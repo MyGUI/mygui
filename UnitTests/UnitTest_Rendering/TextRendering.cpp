@@ -165,6 +165,16 @@ void testTextSelectionAndCursor()
 	f.text->setVisibleCursor(true);
 	f.render(5);
 	f.quad(4, {110, 120, 112, 140}, {64, 32, 66, 52}, f.colour(MyGUI::Colour::White));
+	f.widget->setTextColour(MyGUI::Colour(1, 0, 0, 0.5f));
+	f.render(5);
+	f.quad(4, {110, 120, 112, 140}, {64, 32, 66, 52}, f.colour(MyGUI::Colour(1, 1, 1, 0.5f)));
+	f.text->setCursorColour(MyGUI::Colour(0, 0, 1, 0.75f));
+	f.render(5, false);
+	f.quad(4, {110, 120, 112, 140}, {64, 32, 66, 52}, f.colour(MyGUI::Colour(0, 0, 1, 0.75f)));
+	f.widget->setAlpha(0.5f);
+	f.render(5);
+	f.quad(0, {100, 100, 110, 120}, {16, 32, 26, 52}, f.colour(MyGUI::Colour(1, 0, 0, 0.25f)));
+	f.quad(4, {110, 120, 112, 140}, {64, 32, 66, 52}, f.colour(MyGUI::Colour(0, 0, 1, 0.375f)));
 	f.text->setVisibleCursor(false);
 	f.render(4);
 }
