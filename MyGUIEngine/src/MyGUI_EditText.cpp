@@ -175,6 +175,7 @@ namespace MyGUI
 
 		mCurrentColourNative = (mCurrentColourNative & 0x00FFFFFF) | getMixedNativeAlpha(mColour.alpha);
 		mShadowColourNative = (mShadowColourNative & 0x00FFFFFF) | getMixedNativeAlpha(mShadowColour.alpha);
+		mCursorColourNative = (mCursorColourNative & 0x00FFFFFF) | getMixedNativeAlpha(mCursorColour.alpha);
 		mInverseColourNative = mCurrentColourNative ^ 0x00FFFFFF;
 
 		if (nullptr != mNode)
@@ -309,6 +310,25 @@ namespace MyGUI
 
 		if (nullptr != mNode)
 			mNode->outOfDate(mRenderItem);
+	}
+
+	void EditText::setCursorColour(const Colour& _value)
+	{
+		if (mManualCursorColour && mCursorColour == _value)
+			return;
+
+		mManualCursorColour = true;
+		mCursorColour = _value;
+		mCursorColourNative = texture_utility::toNativeColour(mCursorColour, mVertexFormat);
+		mCursorColourNative = (mCursorColourNative & 0x00FFFFFF) | getMixedNativeAlpha(mCursorColour.alpha);
+
+		if (nullptr != mNode)
+			mNode->outOfDate(mRenderItem);
+	}
+
+	const Colour& EditText::getCursorColour() const
+	{
+		return mCursorColour;
 	}
 
 	size_t EditText::getCursorPosition() const
@@ -596,7 +616,7 @@ namespace MyGUI
 				vertexCount,
 				vertexRect,
 				cursorGlyph->uvRect,
-				mCurrentColourNative | 0x00FFFFFF);
+				mManualCursorColour ? mCursorColourNative : (mCurrentColourNative | 0x00FFFFFF));
 		}
 
 		// number of actually rendered vertices
