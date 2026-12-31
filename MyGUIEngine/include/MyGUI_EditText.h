@@ -65,6 +65,8 @@ namespace MyGUI
 
 		bool isVisibleCursor() const override;
 		void setVisibleCursor(bool _value) override;
+		void setCursorColour(const Colour& _value) override;
+		const Colour& getCursorColour() const override;
 
 		/** Get invert selected text color property. */
 		bool getInvertSelected() const override;
@@ -153,6 +155,9 @@ namespace MyGUI
 		size_t mEndSelect{0};
 		size_t mCursorPosition{0};
 		bool mVisibleCursor{false};
+		bool mManualCursorColour{false};
+		Colour mCursorColour{Colour::White};
+		uint32 mCursorColourNative{0xFFFFFFFF};
 		bool mInvertSelect{true};
 		bool mShadow{false};
 
