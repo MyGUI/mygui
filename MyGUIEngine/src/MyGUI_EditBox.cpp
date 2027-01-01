@@ -1951,11 +1951,26 @@ namespace MyGUI
 			mClientText->setInvertSelected(_value);
 	}
 
+	void EditBox::setCursorColour(const Colour& _value)
+	{
+		if (mClientText != nullptr)
+			mClientText->setCursorColour(_value);
+	}
+
+	const Colour& EditBox::getCursorColour() const
+	{
+		return mClientText == nullptr ? Colour::White : mClientText->getCursorColour();
+	}
+
 	void EditBox::setPropertyOverride(std::string_view _key, std::string_view _value)
 	{
 		/// @wproperty{EditBox, CursorPosition, size_t} Cursor position.
 		if (_key == "CursorPosition")
 			setTextCursor(utility::parseValue<size_t>(_value));
+
+		/// @wproperty{EditBox, CursorColour, Colour} Text caret colour.
+		else if (_key == "CursorColour")
+			setCursorColour(utility::parseValue<Colour>(_value));
 
 		/// @wproperty{EditBox, TextSelect, size_t size_t} Text selection.
 		else if (_key == "TextSelect")

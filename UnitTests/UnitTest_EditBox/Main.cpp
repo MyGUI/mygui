@@ -63,6 +63,9 @@ namespace
 		edit->setProperty("Caption", "abcdef");
 		edit->setProperty("CursorPosition", "2");
 		require(edit->getTextCursor() == 2, "CursorPosition must set the logical cursor index");
+		require(edit->getCursorColour() == MyGUI::Colour::White, "The caret must default to white");
+		edit->setProperty("CursorColour", "0 1 0 0.5");
+		require(edit->getCursorColour() == MyGUI::Colour(0, 1, 0, 0.5f), "CursorColour must accept RGBA");
 		edit->setProperty("TextSelect", "4 1");
 		require(
 			edit->getTextSelectionStart() == 1 && edit->getTextSelectionEnd() == 4 &&

@@ -73,6 +73,15 @@ namespace MyGUI
 		{
 		}
 
+		virtual void setCursorColour(const Colour& /*_value*/)
+		{
+		}
+
+		virtual const Colour& getCursorColour() const
+		{
+			return Colour::White;
+		}
+
 		virtual size_t getCursorPosition() const
 		{
 			return 0;

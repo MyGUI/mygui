@@ -67,6 +67,11 @@ namespace MyGUI
 		/** Get text cursor position */
 		size_t getTextCursor() const;
 
+		/** Set the text caret colour. By default the caret is white and inherits text opacity. */
+		void setCursorColour(const Colour& _value);
+		/** Get the configured text caret colour */
+		const Colour& getCursorColour() const;
+
 
 		/** Set edit text applying tags */
 		void setCaption(const UString& _value) override;
