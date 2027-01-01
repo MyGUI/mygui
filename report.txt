@@ -37,7 +37,7 @@ include/MyGUI_IResource.h                       3                 0   100.00%   
 include/MyGUI_ISerializable.h                   1                 1     0.00%           1                 1     0.00%           2                 2     0.00%           0                 0         -
 include/MyGUI_ISubWidget.h                      7                 6    14.29%           7                 6    14.29%          16                13    18.75%           0                 0         -
 include/MyGUI_ISubWidgetRect.h                  2                 2     0.00%           2                 2     0.00%           4                 4     0.00%           0                 0         -
-include/MyGUI_ISubWidgetText.h                 35                33     5.71%          35                33     5.71%          91                83     8.79%           0                 0         -
+include/MyGUI_ISubWidgetText.h                 37                35     5.41%          37                35     5.41%          96                88     8.33%           0                 0         -
 include/MyGUI_ITexture.h                        4                 2    50.00%           4                 2    50.00%           7                 5    28.57%           0                 0         -
 include/MyGUI_IUnlinkWidget.h                   1                 0   100.00%           1                 0   100.00%           1                 0   100.00%           0                 0         -
 include/MyGUI_IVertexBuffer.h                   1                 0   100.00%           1                 0   100.00%           1                 0   100.00%           0                 0         -
@@ -88,7 +88,7 @@ src/MyGUI_Button.cpp                           91                22    75.82%   
 src/MyGUI_Canvas.cpp                           92                 8    91.30%          40                 7    82.50%         228                23    89.91%          48                 9    81.25%
 src/MyGUI_ChildSkinInfo.cpp                    14                 4    71.43%           3                 2    33.33%          18                 7    61.11%           2                 0   100.00%
 src/MyGUI_ClipboardManager.cpp                 37                 8    78.38%           6                 0   100.00%          33                 0   100.00%           8                 3    62.50%
-src/MyGUI_Colour.cpp                           46                14    69.57%          10                 4    60.00%          96                39    59.38%          28                11    60.71%
+src/MyGUI_Colour.cpp                           46                13    71.74%          10                 4    60.00%          96                38    60.42%          28                10    64.29%
 src/MyGUI_ComboBox.cpp                        221                63    71.49%          54                23    57.41%         419               132    68.50%         126                47    62.70%
 src/MyGUI_CommonStateInfo.cpp                  18                 0   100.00%           3                 0   100.00%          40                 0   100.00%          14                 2    85.71%
 src/MyGUI_ConsoleLogListener.cpp                5                 5     0.00%           3                 3     0.00%          10                10     0.00%           2                 2     0.00%
@@ -103,8 +103,8 @@ src/MyGUI_DataFileStream.cpp                    6                 0   100.00%   
 src/MyGUI_DataManager.cpp                       3                 0   100.00%           2                 0   100.00%           6                 0   100.00%           0                 0         -
 src/MyGUI_DataStream.cpp                       37                 0   100.00%           6                 0   100.00%          40                 0   100.00%          22                 1    95.45%
 src/MyGUI_Delegate.cpp                        113                 5    95.58%          14                 0   100.00%         158                13    91.77%          76                11    85.53%
-src/MyGUI_EditBox.cpp                         970                74    92.37%         115                13    88.70%        1492                93    93.77%         746               150    79.89%
-src/MyGUI_EditText.cpp                        293                34    88.40%          50                 8    84.00%         536                49    90.86%         206                36    82.52%
+src/MyGUI_EditBox.cpp                         980                75    92.35%         117                13    88.89%        1501                93    93.80%         752               152    79.79%
+src/MyGUI_EditText.cpp                        305                36    88.20%          52                 8    84.62%         550                50    90.91%         214                40    81.31%
 src/MyGUI_Exception.cpp                        18                 7    61.11%           8                 2    75.00%          52                26    50.00%           4                 4     0.00%
 src/MyGUI_FactoryManager.cpp                   61                19    68.85%           9                 2    77.78%          76                29    61.84%          22                11    50.00%
 src/MyGUI_FileLogListener.cpp                  12                12     0.00%           6                 6     0.00%          27                27     0.00%           6                 6     0.00%
@@ -184,4 +184,4 @@ Files which contain no functions:
 include/MyGUI_Diagnostic.h                      0                 0         -           0                 0         -           0                 0         -           0                 0         -
 include/MyGUI_LogManager.h                      0                 0         -           0                 0         -           0                 0         -           0                 0         -
 --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-TOTAL                                       12576              2811    77.65%        2405               521    78.34%       19952              3415    82.88%        6936              1782    74.31%
+TOTAL                                       12600              2815    77.66%        2411               523    78.31%       19980              3420    82.88%        6950              1787    74.29%
